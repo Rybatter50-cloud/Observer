@@ -109,7 +109,7 @@ See `.env.example` for all available settings.
 
 Observer uses [GLiNER](https://github.com/urchade/GLiNER) (`urchade/gliner_medium-v2.1`, ~80MB) to extract named entities from article titles and descriptions. Entity types: Person, Organization, Location, Country, Military Unit, Weapon.
 
-Entity extraction runs as a batch script — not inline during collection:
+Entity extraction can be run as a batch script — But now runs inline during collection, so script is not needed:
 
 ```bash
 # Extract entities from unprocessed signals (default: 500)
